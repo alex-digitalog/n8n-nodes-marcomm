@@ -2,7 +2,7 @@
 
 n8n community nodes for [Marcomm AI](https://marcomm.works). Write press releases, blog posts, press events and RSVP invitations from a workflow, send them for approval, publish them to your newsroom and blog, email them to journalists, and start a workflow when something changes.
 
-The nodes call the Marcomm AI public API (`https://marcomm.works/api/v1`, documented at [marcomm.works/developers](https://marcomm.works/developers)). Nothing else is contacted and the package has no runtime dependencies.
+The nodes call the Marcomm AI public API (`https://marcomm.works/api/v1`, described in its [OpenAPI specification](https://marcomm.works/api/v1/openapi.json)). Nothing else is contacted and the package has no runtime dependencies.
 
 - **Marcomm AI** node: five resources, 28 operations.
 - **Marcomm AI Trigger** node: polls for new and changed items.

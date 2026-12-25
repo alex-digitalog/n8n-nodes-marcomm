@@ -8,7 +8,7 @@ export class MarcommOAuth2Api implements ICredentialType {
   name = 'marcommOAuth2Api';
   extends = ['oAuth2Api'];
   displayName = 'Marcomm AI OAuth2 API';
-  documentationUrl = 'https://marcomm.works/developers';
+  documentationUrl = 'https://marcomm.works/guide/connect-n8n';
   icon = { light: 'file:marcomm.svg', dark: 'file:marcomm.dark.svg' } as const;
 
   properties: INodeProperties[] = [

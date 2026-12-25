@@ -3,7 +3,7 @@ import type { IAuthenticateGeneric, ICredentialTestRequest, ICredentialType, INo
 export class MarcommApi implements ICredentialType {
   name = 'marcommApi';
   displayName = 'Marcomm AI API';
-  documentationUrl = 'https://marcomm.works/developers';
+  documentationUrl = 'https://marcomm.works/guide/connect-n8n';
   icon = { light: 'file:marcomm.svg', dark: 'file:marcomm.dark.svg' } as const;
 
   properties: INodeProperties[] = [

@@ -51,7 +51,7 @@ export const pressEventFields: INodeProperties[] = [
       type: 'collection',
       placeholder: 'Add field',
       default: {},
-      options: [input('title', 'Title', 'New name.'), ...eventFields(), input('inviteSubject', 'Invitation Subject', 'Subject of the invitation email.'), input('inviteMessage', 'Invitation Message', 'Text of the invitation email.', { typeOptions: { rows: 3 } })],
+      options: [input('title', 'Title', 'New name.'), ...eventFields()],
     } as INodeProperties,
   ]),
   ...listControls(R, 'getAll', {
